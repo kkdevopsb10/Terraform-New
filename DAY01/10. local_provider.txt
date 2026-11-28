@@ -1,0 +1,24 @@
+terraform {
+  required_providers {
+    local = {
+      source  = "hashicorp/local"
+      version = "2.9.1"
+    }
+  }
+}
+
+provider "local" {
+  # Configuration options
+}
+resource "local_file" "kkfile"{
+  filename = "kkdevops.txt"
+  content = "welcome to terraform sessions"
+  file_permission = "0444"
+}
+
+resource "local_file" "kkfile2"{
+  filename = "kkdevops2.txt"
+  content = "welcome to terraform sessions"
+  file_permission = "0444"
+}
+
